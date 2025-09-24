@@ -1,0 +1,109 @@
+.browse-teachers {
+  padding: 40px;
+  background: #f9f9f9;
+}
+
+.browse-teachers h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.teacher-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  gap: 25px;
+}
+
+.teacher-card-complete {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease;
+}
+
+.teacher-card-complete:hover {
+  transform: translateY(-4px);
+}
+
+.teacher-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.teacher-photo {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+}
+
+.teacher-info h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.teacher-info p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+  color: #c26eff;
+  font-weight: 500;
+}
+
+hr {
+  margin: 15px 0;
+  border: none;
+  border-top: 1px solid #eee;
+}
+
+.teacher-details {
+  font-size: 0.95rem;
+  color: #444;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.teacher-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.teacher-actions .btn {
+  padding: 10px 16px;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.teacher-actions .btn:hover {
+  opacity: 0.9;
+}
+
+.teacher-actions .btn-outline {
+  background: transparent;
+  border: 2px solid #6a11cb;
+  color: #6a11cb;
+}
+
+.teacher-actions .btn-outline:hover {
+  background-color: #f1ebff;
+}

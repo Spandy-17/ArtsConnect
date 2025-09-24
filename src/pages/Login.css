@@ -1,0 +1,101 @@
+.login-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  background: linear-gradient(135deg, #6b73ff, #000dff);
+  padding: 2rem;
+}
+
+.login-container {
+  display: flex;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.login-left {
+  flex: 1;
+  background: transparent;
+  color: #333;
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.login-right {
+  flex: 1;
+  padding: 3rem;
+  background-color: #fff;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  margin-top: 1rem;
+}
+
+.login-form input {
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 1rem;
+  background-color: #f5faff;
+  color: #000; /* ✅ Black text for visibility */
+  font-size: 1rem;
+}
+
+.login-form input::placeholder {
+  color: #555; /* ✅ Optional: darker placeholder text */
+}
+
+.login-form button {
+  background: #6b73ff;
+  color: white;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.login-form button:hover {
+  background: #5865f2;
+}
+
+.error-text {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: -0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.login-link {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: #444;
+  text-align: center;
+}
+
+.login-link a {
+  color: #000dff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}

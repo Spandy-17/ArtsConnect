@@ -1,0 +1,89 @@
+.teacher-login {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 40px 20px;
+}
+
+.teacher-login form {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.teacher-login h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2d3748;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.teacher-login label {
+  display: block;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+.teacher-login input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  margin-top: 8px;
+  background: #f7fafc;
+  color: #2d3748;
+}
+
+.teacher-login input:focus {
+  outline: none;
+  border-color: #667eea;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+
+.teacher-login button {
+  width: 100%;
+  background: #667eea;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 10px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.teacher-login button:hover {
+  background: #5a67d8;
+}
+
+/* Optional: Responsive enhancements */
+@media (max-width: 480px) {
+  .teacher-login form {
+    padding: 30px 20px;
+  }
+
+  .teacher-login h2 {
+    font-size: 1.5rem;
+  }
+
+  .teacher-login input {
+    font-size: 14px;
+  }
+
+  .teacher-login button {
+    font-size: 15px;
+  }
+}
